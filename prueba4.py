@@ -99,3 +99,4 @@ def mostrarvehiculos(vehiculos):
     print(f"--- Inventario ({len(vehiculos)} registros) ---")
     for idx, vehiculo in enumerate(vehiculos, start=1):
         print(f"{idx}. {vehiculo['modelo'].title()} ({vehiculo['año']}) ({vehiculo['precio']}) ({vehiculo['disponibilidad']})")
+        
